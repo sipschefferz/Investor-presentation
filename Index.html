@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>TSchefferz | Investor presentation</title>
+        <title>Schefferz | Investor presentation</title>
         <meta name="claude:search" content="Investor presentation for Schefferz, a premium Indian mixer brand in slim 250 ml cans. Editorial layout with a sticky can stage that changes colour per flavour, business model, an editable unit economics calculator, market size, competition, roadmap, financials, compliance, FAQ and the funding ask.">
         <meta name="color-scheme" content="light">
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -340,7 +340,7 @@
                 top: 0;
                 height: 100svh;
                 overflow: hidden;
-                display: grid;
+                display: list-item;
                 place-items: center
             }
 
@@ -354,18 +354,19 @@
             }
 
             .man .s:after {
-                content: "";
+                /* content: ""; */
                 position: absolute;
                 inset: 0;
-                background: linear-gradient(#0F2A20cc,#0F2A2066 50%,#0F2A20dd)
+                /* background: linear-gradient(#0F2A20cc,#0F2A2066 50%,#0F2A20dd); */
             }
 
             .man p {
                 position: relative;
                 z-index: 2;
-                font: 400 clamp(30px,5.4vw,70px)/1.12 'DM Sans',system-ui,sans-serif;
+                font: 500 clamp(30px,5.4vw,92px)/1.12 'DM Sans',system-ui,sans-serif;
                 max-width: 19ch;
-                width: min(1000px,86vw)
+                width: min(1000px,86vw);
+                text-align: center;
             }
 
             .range {
@@ -1276,9 +1277,11 @@
                                     <u style="background:#9aa8a0"></u>GST
                                 
                                 
+                                
                                 </span>
                                 <span>
                                     <u style="background:#C9B98A"></u>Trade margin
+                                
                                 
                                 
                                 </span>
@@ -1286,9 +1289,11 @@
                                     <u style="background:#0F2A20;border:1px solid #888"></u>Cost to make and deliver
                                 
                                 
+                                
                                 </span>
                                 <span>
                                     <u style="background:#F7CF51"></u>Gross profit
+                                
                                 
                                 
                                 </span>
@@ -1414,6 +1419,7 @@
                     <p class="k">The market</p>
                     <div class="big">
                         $<span data-n="222">0</span>M to $<span data-n="472">0</span>M
+                    
                     
                     
                     </div>
