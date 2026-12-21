@@ -170,8 +170,9 @@
             }
 
             #ld img {
-                width: min(52vw,300px);
-                animation: ldi 1.2s ease both
+                width: min(52vw,700px);
+                animation: ldi 1.2s ease both;
+                filter: brightness(0) saturate(100%) invert(12%) sepia(30%) saturate(900%) hue-rotate(110deg);
             }
 
             @keyframes ldi {
@@ -200,7 +201,7 @@
             }
 
             nav img {
-                height: 24px;
+                height: 40px;
                 filter: brightness(0) saturate(100%) invert(12%) sepia(30%) saturate(900%) hue-rotate(110deg)
             }
 
@@ -224,8 +225,9 @@
                 left: 0;
                 height: 3px;
                 width: 0;
-                background: var(--sun);
-                z-index: 60
+                /* background: var(--sun); */
+                z-index: 60;
+                background: repeating-linear-gradient( to right, var(--sun) 0 10vw, #F5EDE0 10vw 14.23vw, var(--sun) 14.23vw 15.16vw );
             }
 
             .hero {
@@ -1783,6 +1785,7 @@
                     <p class="k">Let’s build together</p>
                     <div class="big">
                         One brand.<br>One great line.
+                    
                     </div>
                     <p class="lead">We want a partner for the long run. Thank you for your time.</p>
                     <a class="btn" href="mailto:hello@schefferz.com?subject=Schefferz%20manufacturing">Get in touch</a>
