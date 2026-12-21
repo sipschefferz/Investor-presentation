@@ -162,7 +162,11 @@
             #ld {
                 position: fixed;
                 inset: 0;
-                background: #F7CF51;
+                background: repeating-linear-gradient( to right,
+                var(--sun) 0 10vw,
+                #F5EDE0 10vw 14.23vw,
+                var(--sun) 14.23vw 15.16vw
+                );
                 z-index: 99;
                 display: grid;
                 place-items: center;
