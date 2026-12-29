@@ -1841,7 +1841,7 @@
                 c: 18,
                 on: 0
             }];
-            E('fcs').innerHTML = FL.map( (f, i) => '<div class="fc' + (f.on ? '' : ' off') + '" id="fc' + i + '"><h3>' + f.n + '</h3><label class="inc"><input type="checkbox" id="in' + i + '"' + (f.on ? ' checked' : '') + '> Include in first order</label><label>All-in cost per can<b id="vc' + i + '"></b></label><input type="range" id="c' + i + '" min="5" max="70" value="' + f.c + '"><label>Minimum order (cans)<b id="vm' + i + '"></b></label><input type="range" id="m' + i + '" min="500" max="60000" step="500" value="500"><label>MRP per can, incl. GST<b id="vp' + i + '"></b></label><input type="range" id="p' + i + '" min="30" max="150" value="30"></div>').join('');
+            E('fcs').innerHTML = FL.map( (f, i) => '<div class="fc' + (f.on ? '' : ' off') + '" id="fc' + i + '"><h3>' + f.n + '</h3><label class="inc"><input type="checkbox" id="in' + i + '"' + (f.on ? ' checked' : '') + '> Include in first order</label><label>All-in cost per can<b id="vc' + i + '"></b></label><input type="range" id="c' + i + '" min="5" max="70" value="' + f.c + '"><label>Minimum order (cans)<b id="vm' + i + '"></b></label><input type="range" id="m' + i + '" min="50" max="60000" step="500" value="500"><label>MRP per can, incl. GST<b id="vp' + i + '"></b></label><input type="range" id="p' + i + '" min="30" max="150" value="30"></div>').join('');
             function q() {
                 const tm = +E('tm').value / 100;
                 E('vT').textContent = (tm * 100) + '%';
